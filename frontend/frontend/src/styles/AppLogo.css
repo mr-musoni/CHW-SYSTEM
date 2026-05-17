@@ -1,0 +1,130 @@
+/* App Logo Component Styling */
+
+.app-logo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-family: inherit;
+}
+
+/* SIZE VARIANTS */
+
+.app-logo.logo-sm .logo-image {
+  width: 32px;
+  height: 32px;
+}
+
+.app-logo.logo-sm .logo-title {
+  font-size: 14px;
+  margin: 0;
+}
+
+.app-logo.logo-sm .logo-subtitle {
+  font-size: 11px;
+  margin: 0;
+}
+
+/* Medium size (default) */
+.app-logo.logo-md .logo-image {
+  width: 48px;
+  height: 48px;
+}
+
+.app-logo.logo-md .logo-title {
+  font-size: 18px;
+  margin: 0;
+}
+
+.app-logo.logo-md .logo-subtitle {
+  font-size: 12px;
+  margin: 0;
+}
+
+/* Large size */
+.app-logo.logo-lg .logo-image {
+  width: 64px;
+  height: 64px;
+}
+
+.app-logo.logo-lg .logo-title {
+  font-size: 24px;
+  margin: 0;
+}
+
+.app-logo.logo-lg .logo-subtitle {
+  font-size: 13px;
+  margin: 0;
+}
+
+/* VARIANT: Icon only */
+.app-logo.variant-icon .logo-text {
+  display: none;
+}
+
+.app-logo.variant-icon {
+  gap: 0;
+  justify-content: center;
+}
+
+/* VARIANT: Full (default) */
+.app-logo.variant-full {
+  flex-direction: row;
+}
+
+/* THEME: Light (default) */
+.app-logo.theme-light .logo-image {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.app-logo.theme-light .logo-title {
+  color: #1f2937;
+  font-weight: 700;
+}
+
+.app-logo.theme-light .logo-subtitle {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+/* THEME: Dark */
+.app-logo.theme-dark .logo-image {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.app-logo.theme-dark .logo-title {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.app-logo.theme-dark .logo-subtitle {
+  color: #d1d5db;
+  font-weight: 500;
+}
+
+/* Logo Image Styling */
+.app-logo .logo-image {
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.app-logo .logo-image:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo Text Container */
+.app-logo .logo-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.app-logo .logo-title,
+.app-logo .logo-subtitle {
+  margin: 0;
+  line-height: 1.2;
+}

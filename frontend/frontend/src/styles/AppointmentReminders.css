@@ -1,0 +1,492 @@
+/* 📅 APPOINTMENT REMINDERS STYLING */
+/* File: src/styles/AppointmentReminders.css */
+
+.appointment-reminders-page {
+  padding: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ============ PAGE HEADER ============ */
+.page-header {
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  font-size: 2em;
+  color: #1e3c72;
+  margin: 0 0 10px 0;
+  font-weight: 700;
+}
+
+.page-header p {
+  color: #666;
+  margin: 0;
+  font-size: 1.05em;
+}
+
+/* ============ STATISTICS GRID ============ */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.stat-icon {
+  font-size: 2em;
+  color: #667eea;
+  flex-shrink: 0;
+}
+
+.stat-label {
+  font-size: 0.9em;
+  color: #999;
+  margin: 0;
+}
+
+.stat-value {
+  font-size: 2em;
+  font-weight: 700;
+  color: #1e3c72;
+  margin: 5px 0 0 0;
+}
+
+/* ============ TABS ============ */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.tab {
+  padding: 12px 20px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-weight: 600;
+  color: #999;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+  font-size: 1em;
+}
+
+.tab:hover {
+  color: #667eea;
+}
+
+.tab.active {
+  color: #667eea;
+  border-bottom-color: #667eea;
+}
+
+/* ============ REMINDERS CONTAINER ============ */
+.reminders-container {
+  display: grid;
+  gap: 20px;
+}
+
+/* ============ REMINDER CARD ============ */
+.reminder-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-left: 4px solid #667eea;
+  transition: all 0.3s ease;
+}
+
+.reminder-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.reminder-card.sent {
+  border-left-color: #10b981;
+}
+
+.reminder-card.failed {
+  border-left-color: #ef4444;
+}
+
+.reminder-card.partial {
+  border-left-color: #f59e0b;
+}
+
+/* ============ REMINDER HEADER ============ */
+.reminder-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 20px;
+  gap: 20px;
+}
+
+.reminder-info h3 {
+  font-size: 1.3em;
+  color: #1e3c72;
+  margin: 0 0 5px 0;
+  font-weight: 700;
+}
+
+.reminder-info .facility {
+  color: #999;
+  margin: 0;
+  font-size: 0.9em;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.85em;
+  white-space: nowrap;
+}
+
+.status-badge.sent {
+  background: #d1fae5;
+  color: #10b981;
+}
+
+.status-badge.pending {
+  background: #fef3c7;
+  color: #f59e0b;
+}
+
+.status-badge.failed {
+  background: #fee2e2;
+  color: #ef4444;
+}
+
+.status-badge.partial {
+  background: #fee2e2;
+  color: #f97316;
+}
+
+/* ============ REMINDER DETAILS ============ */
+.reminder-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #333;
+  font-size: 0.95em;
+}
+
+.detail-row .icon {
+  color: #667eea;
+  font-size: 1.1em;
+  flex-shrink: 0;
+}
+
+/* ============ REMINDER METHOD ============ */
+.reminder-method {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.method-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+.method-badge.email {
+  background: #dbeafe;
+  color: #0284c7;
+}
+
+.method-badge.sms {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+/* ============ REMINDER ACTIONS ============ */
+.reminder-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9em;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.btn-secondary {
+  background: #e0e0e0;
+  color: #333;
+}
+
+.btn-secondary:hover {
+  background: #d0d0d0;
+}
+
+.btn-danger {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
+
+/* ============ SENT INFO ============ */
+.sent-info {
+  background: #f0fdf4;
+  border-left: 3px solid #10b981;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 0.9em;
+  color: #166534;
+}
+
+.sent-info p {
+  margin: 5px 0;
+}
+
+.sent-info p.error {
+  color: #dc2626;
+  background: #fef2f2;
+}
+
+/* ============ EMPTY STATE ============ */
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.empty-icon {
+  font-size: 4em;
+  color: #ccc;
+  margin-bottom: 15px;
+}
+
+.empty-state h3 {
+  color: #999;
+  margin: 0 0 10px 0;
+  font-size: 1.3em;
+}
+
+.empty-state p {
+  color: #bbb;
+  margin: 0;
+}
+
+/* ============ MODALS ============ */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modal-content h2 {
+  color: #1e3c72;
+  margin: 0 0 20px 0;
+  font-size: 1.5em;
+}
+
+/* ============ FORM GROUPS ============ */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #333;
+  font-weight: 600;
+  font-size: 0.95em;
+}
+
+.form-group input[type="date"],
+.form-group input[type="time"],
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1em;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.form-group input[type="date"]:focus,
+.form-group input[type="time"]:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* ============ MODAL ACTIONS ============ */
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 25px;
+  justify-content: flex-end;
+}
+
+.modal-actions .btn {
+  flex: 1;
+  justify-content: center;
+}
+
+/* ============ LOADING CONTAINER ============ */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #e0e0e0;
+  border-top-color: #667eea;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loading-container p {
+  margin-top: 20px;
+  color: #999;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 768px) {
+  .appointment-reminders-page {
+    padding: 20px;
+  }
+
+  .page-header h1 {
+    font-size: 1.5em;
+  }
+
+  .reminder-header {
+    flex-direction: column;
+  }
+
+  .reminder-details {
+    grid-template-columns: 1fr;
+  }
+
+  .reminder-actions {
+    flex-direction: column;
+  }
+
+  .reminder-actions .btn {
+    width: 100%;
+  }
+
+  .tabs {
+    flex-wrap: wrap;
+  }
+
+  .modal-content {
+    width: 95%;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+  }
+
+  .modal-actions .btn {
+    width: 100%;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
